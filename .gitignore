@@ -1,0 +1,45 @@
+# 模型权重
+weight/
+*.pth
+*.pt
+*.ckpt
+*.pth.tar
+
+# 临时实验数据 / 输出
+linshi/
+result/
+results/
+outputs/
+
+# 压缩包
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+
+# 日志
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# 虚拟环境
+.venv/
+venv/
+env/
+*.egg-info/
+
+# IDE / 系统文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
